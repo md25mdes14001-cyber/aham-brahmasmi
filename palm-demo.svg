@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  A stylised palm used by /palm/capture?demo=1 as a placeholder subject when
+  there is no real photo to run on.
+
+  The detector will likely NOT find a MediaPipe hand in this vector drawing —
+  that is deliberate. The demo button exists to show the whole capture →
+  overlay → reading UI without requiring a camera. If no hand is detected,
+  the capture page shows the "no open palm" hint and offers a retake; the
+  user then uploads a real photo.
+
+  For a working demo image, replace this file with a licensed JPEG/PNG palm
+  photo. Nothing in the app assumes the file is SVG.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="640" viewBox="0 0 512 640">
+  <rect width="100%" height="100%" fill="#f2e6d8"/>
+  <g fill="#e2b48a" stroke="#6d3b2e" stroke-width="2" stroke-linejoin="round">
+    <path d="M160 580 L130 420 L140 310 L170 250 L200 120 L230 110 L245 250 L265 120 L290 115 L305 245 L330 130 L355 135 L365 260 L395 220 L410 240 L395 340 L380 420 L355 580 Z"/>
+  </g>
+  <g stroke="#6d3b2e" stroke-width="2" stroke-linecap="round" fill="none">
+    <path d="M190 330 Q 260 320 345 335"/>
+    <path d="M180 395 Q 260 370 360 400"/>
+    <path d="M200 450 Q 230 480 260 560"/>
+  </g>
+  <text x="256" y="620" text-anchor="middle" font-family="Inter,sans-serif" font-size="16" fill="#6d3b2e">demo image · upload a real palm photo</text>
+</svg>
