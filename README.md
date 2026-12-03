@@ -17,6 +17,8 @@ loaded.
 
 ## What it covers
 
+Six sections, all of them working offline once the page has loaded.
+
 - **Panchang** — tithi, nakshatra, yoga, karana and vara, with sunrise,
   sunset, moonrise and moonset, plus Rahu Kaal, Abhijit, Brahma Muhurta and
   the day and night Choghadiya.
@@ -27,7 +29,21 @@ loaded.
   because they apply different rules; this one says which it used, so a
   difference can be explained rather than argued about.
 
+- **Materials** — a reference on common puja materials: what they are
+  usually made of, and what tradition and evidence each say. It is a
+  reference, not a check on a specific product, and it says so.
+- **Rituals** — the daily cycle, with Brahma Muhurta computed for your city
+  and date rather than printed as a fixed time.
+- **Learn** — principles with their sources. Course progress reads zero,
+  because no lessons are written yet and nobody has taken any.
+
 Hindi and English throughout.
+
+## Not here yet
+
+Accounts, civic reports, circles and events need a server and a database.
+They are built and tested but not deployed, so they are left out rather
+than shown as a sign-in form with nothing behind it.
 
 ## Accuracy, honestly
 
