@@ -1,0 +1,4 @@
+# This repository holds BUILT FILES ONLY. Nothing here is edited by hand, so
+# no line ending should ever be rewritten: what is committed must be exactly
+# what the build produced and what the browser will fetch.
+* -text
